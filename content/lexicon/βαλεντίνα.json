@@ -1,0 +1,24 @@
+{
+  "lemma": "Βαλεντίνα",
+  "translation": [
+    "Валентина"
+  ],
+  "pos": "other",
+  "gender": "f",
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η Βαλεντίνα είναι από τη Ρωσία.",
+    "ru": "Валентина из России."
+  },
+  "lemma_key": "βαλεντίνα",
+  "surfaces": [
+    "Βαλεντίνα"
+  ],
+  "msg_ids": [
+    125582
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

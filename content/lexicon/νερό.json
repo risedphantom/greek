@@ -1,0 +1,35 @@
+{
+  "lemma": "νερό",
+  "translation": [
+    "вода"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ο/-α",
+  "forms": {
+    "sg": {
+      "nom": "το νερό",
+      "gen": "του νερού",
+      "acc": "το νερό"
+    },
+    "pl": {
+      "nom": "τα νερά",
+      "gen": "των νερών",
+      "acc": "τα νερά"
+    }
+  },
+  "example": {
+    "el": "Θέλω ένα ποτήρι νερό.",
+    "ru": "Я хочу стакан воды."
+  },
+  "lemma_key": "νερό",
+  "surfaces": [
+    "νερό"
+  ],
+  "msg_ids": [
+    125581
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

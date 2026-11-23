@@ -1,0 +1,35 @@
+{
+  "lemma": "άνεργη",
+  "translation": [
+    "безработная"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-η/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η άνεργη",
+      "gen": "της άνεργης",
+      "acc": "την άνεργη"
+    },
+    "pl": {
+      "nom": "οι άνεργες",
+      "gen": "των ανέργων",
+      "acc": "τις άνεργες"
+    }
+  },
+  "example": {
+    "el": "Η Μαρία είναι άνεργη.",
+    "ru": "Мария безработная."
+  },
+  "lemma_key": "άνεργη",
+  "surfaces": [
+    "άνεργη"
+  ],
+  "msg_ids": [
+    125585
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

@@ -1,0 +1,35 @@
+{
+  "lemma": "Απρίλιος",
+  "translation": [
+    "апрель"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "-ος/-οι",
+  "forms": {
+    "sg": {
+      "nom": "ο Απρίλιος",
+      "gen": "του Απριλίου",
+      "acc": "τον Απρίλιο"
+    },
+    "pl": {
+      "nom": "οι Απρίλιοι",
+      "gen": "των Απριλίων",
+      "acc": "τους Απριλίους"
+    }
+  },
+  "example": {
+    "el": "Τον Απρίλιο έχουμε Πάσχα.",
+    "ru": "В апреле у нас Пасха."
+  },
+  "lemma_key": "απρίλιοσ",
+  "surfaces": [
+    "Απρίλιο"
+  ],
+  "msg_ids": [
+    125581
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

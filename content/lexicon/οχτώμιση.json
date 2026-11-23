@@ -1,0 +1,24 @@
+{
+  "lemma": "οχτώμιση",
+  "translation": [
+    "восемь тридцать"
+  ],
+  "pos": "phrase",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η ταινία αρχίζει στις οχτώμιση.",
+    "ru": "Фильм начинается в восемь тридцать."
+  },
+  "lemma_key": "οχτώμιση",
+  "surfaces": [
+    "οχτώμιση"
+  ],
+  "msg_ids": [
+    125582
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

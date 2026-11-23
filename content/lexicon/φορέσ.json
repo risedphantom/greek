@@ -1,0 +1,36 @@
+{
+  "lemma": "φορές",
+  "translation": [
+    "раз",
+    "случаи"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-ά/-ές",
+  "forms": {
+    "sg": {
+      "nom": "η φορά",
+      "gen": "της φοράς",
+      "acc": "τη φορά"
+    },
+    "pl": {
+      "nom": "οι φορές",
+      "gen": "των φορών",
+      "acc": "τις φορές"
+    }
+  },
+  "example": {
+    "el": "Μία φορά την εβδομάδα.",
+    "ru": "Один раз в неделю."
+  },
+  "lemma_key": "φορέσ",
+  "surfaces": [
+    "φορές"
+  ],
+  "msg_ids": [
+    125585
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

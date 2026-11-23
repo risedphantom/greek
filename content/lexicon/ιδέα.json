@@ -1,0 +1,35 @@
+{
+  "lemma": "ιδέα",
+  "translation": [
+    "идея"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-α/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η ιδέα",
+      "gen": "της ιδέας",
+      "acc": "την ιδέα"
+    },
+    "pl": {
+      "nom": "οι ιδέες",
+      "gen": "των ιδεών",
+      "acc": "τις ιδέες"
+    }
+  },
+  "example": {
+    "el": "Έχω μια καλή ιδέα.",
+    "ru": "У меня есть хорошая идея."
+  },
+  "lemma_key": "ιδέα",
+  "surfaces": [
+    "ιδέα"
+  ],
+  "msg_ids": [
+    125579
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

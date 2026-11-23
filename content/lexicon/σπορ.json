@@ -1,0 +1,35 @@
+{
+  "lemma": "σπορ",
+  "translation": [
+    "спорт"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ρ/-ρ",
+  "forms": {
+    "sg": {
+      "nom": "το σπορ",
+      "gen": "του σπορ",
+      "acc": "το σπορ"
+    },
+    "pl": {
+      "nom": "τα σπορ",
+      "gen": "των σπορ",
+      "acc": "τα σπορ"
+    }
+  },
+  "example": {
+    "el": "Το ποδόσφαιρο είναι ένα δημοφιλές σπορ.",
+    "ru": "Футбол — популярный вид спорта."
+  },
+  "lemma_key": "σπορ",
+  "surfaces": [
+    "σπορ"
+  ],
+  "msg_ids": [
+    125583
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

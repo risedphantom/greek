@@ -1,0 +1,25 @@
+{
+  "lemma": "μπράβο",
+  "translation": [
+    "браво",
+    "молодец"
+  ],
+  "pos": "phrase",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Μπράβο, πολύ καλή δουλειά!",
+    "ru": "Браво, очень хорошая работа!"
+  },
+  "lemma_key": "μπράβο",
+  "surfaces": [
+    "Μπράβο"
+  ],
+  "msg_ids": [
+    125579
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

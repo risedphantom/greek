@@ -1,0 +1,38 @@
+{
+  "lemma": "ζεστός",
+  "translation": [
+    "тёплый",
+    "жаркий"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "ος, η, ο",
+  "forms": {
+    "m": {
+      "sg": "ζεστός",
+      "pl": "ζεστοί"
+    },
+    "f": {
+      "sg": "ζεστή",
+      "pl": "ζωστές"
+    },
+    "n": {
+      "sg": "ζεστό",
+      "pl": "ζεστά"
+    }
+  },
+  "example": {
+    "el": "Ο καιρός είναι ζεστός.",
+    "ru": "Погода тёплая."
+  },
+  "lemma_key": "ζεστόσ",
+  "surfaces": [
+    "ζέστη"
+  ],
+  "msg_ids": [
+    125581
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

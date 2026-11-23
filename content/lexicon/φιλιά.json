@@ -1,0 +1,35 @@
+{
+  "lemma": "φιλιά",
+  "translation": [
+    "поцелуи"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ί/-ιά",
+  "forms": {
+    "sg": {
+      "nom": "το φιλί",
+      "gen": "του φιλιού",
+      "acc": "το φιλί"
+    },
+    "pl": {
+      "nom": "τα φιλιά",
+      "gen": "των φιλιών",
+      "acc": "τα φιλιά"
+    }
+  },
+  "example": {
+    "el": "Σου στέλνω πολλά φιλιά.",
+    "ru": "Посылаю тебе много поцелуев."
+  },
+  "lemma_key": "φιλιά",
+  "surfaces": [
+    "φιλιά"
+  ],
+  "msg_ids": [
+    125580
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

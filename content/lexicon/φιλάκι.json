@@ -1,0 +1,36 @@
+{
+  "lemma": "φιλάκι",
+  "translation": [
+    "поцелуйчик",
+    "чмок"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ι/-α",
+  "forms": {
+    "sg": {
+      "nom": "το φιλάκι",
+      "gen": "του φιλακίου",
+      "acc": "το φιλάκι"
+    },
+    "pl": {
+      "nom": "τα φιλάκια",
+      "gen": "των φιλακίων",
+      "acc": "τα φιλάκια"
+    }
+  },
+  "example": {
+    "el": "Ένα μικρό φιλάκι για σένα.",
+    "ru": "Маленький чмок для тебя."
+  },
+  "lemma_key": "φιλάκι",
+  "surfaces": [
+    "Φιλάκια"
+  ],
+  "msg_ids": [
+    125582
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

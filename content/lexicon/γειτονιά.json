@@ -1,0 +1,36 @@
+{
+  "lemma": "γειτονιά",
+  "translation": [
+    "район",
+    "соседство"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-ιά/-ιές",
+  "forms": {
+    "sg": {
+      "nom": "η γειτονιά",
+      "gen": "της γειτονιάς",
+      "acc": "τη γειτονιά"
+    },
+    "pl": {
+      "nom": "οι γειτονιές",
+      "gen": "των γειτονιών",
+      "acc": "τις γειτονιές"
+    }
+  },
+  "example": {
+    "el": "Η γειτονιά μου είναι ήσυχη.",
+    "ru": "Мой район тихий."
+  },
+  "lemma_key": "γειτονιά",
+  "surfaces": [
+    "γειτονιά"
+  ],
+  "msg_ids": [
+    125582
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}
