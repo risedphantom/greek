@@ -1,0 +1,36 @@
+{
+  "lemma": "έκπτωση",
+  "translation": [
+    "скидка",
+    "снижение"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-πτωση/-πτωση",
+  "forms": {
+    "sg": {
+      "nom": "η έκπτωση",
+      "gen": "της έκπτωσης",
+      "acc": "την έκπτωση"
+    },
+    "pl": {
+      "nom": "οι εκπτώσεις",
+      "gen": "των εκπτώσεων",
+      "acc": "τις εκπτώσεις"
+    }
+  },
+  "example": {
+    "el": "Υπάρχει έκπτωση 20%.",
+    "ru": "Есть скидка 20%."
+  },
+  "lemma_key": "έκπτωση",
+  "surfaces": [
+    "έκπτωση"
+  ],
+  "msg_ids": [
+    125749
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

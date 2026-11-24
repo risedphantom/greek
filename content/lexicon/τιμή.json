@@ -1,0 +1,36 @@
+{
+  "lemma": "τιμή",
+  "translation": [
+    "цена",
+    "честь"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-ή/-ές",
+  "forms": {
+    "sg": {
+      "nom": "η τιμή",
+      "gen": "της τιμής",
+      "acc": "την τιμή"
+    },
+    "pl": {
+      "nom": "οι τιμές",
+      "gen": "των τιμών",
+      "acc": "τις τιμές"
+    }
+  },
+  "example": {
+    "el": "Ποια είναι η τιμή του;",
+    "ru": "Какова его цена?"
+  },
+  "lemma_key": "τιμή",
+  "surfaces": [
+    "τιμή"
+  ],
+  "msg_ids": [
+    125749
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

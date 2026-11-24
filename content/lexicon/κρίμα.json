@@ -1,0 +1,36 @@
+{
+  "lemma": "κρίμα",
+  "translation": [
+    "жаль",
+    "стыд"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-α/-ες",
+  "forms": {
+    "sg": {
+      "nom": "το κρίμα",
+      "gen": "του κρίματος",
+      "acc": "το κρίμα"
+    },
+    "pl": {
+      "nom": "τα κρίματα",
+      "gen": "των κριμάτων",
+      "acc": "τα κρίματα"
+    }
+  },
+  "example": {
+    "el": "Είναι κρίμα που δεν ήρθες.",
+    "ru": "Жаль, что ты не пришел."
+  },
+  "lemma_key": "κρίμα",
+  "surfaces": [
+    "κρίμα"
+  ],
+  "msg_ids": [
+    125752
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

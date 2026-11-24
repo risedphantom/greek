@@ -1,0 +1,35 @@
+{
+  "lemma": "κλειδί",
+  "translation": [
+    "ключ"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ί/-ιά",
+  "forms": {
+    "sg": {
+      "nom": "το κλειδί",
+      "gen": "του κλειδιού",
+      "acc": "το κλειδί"
+    },
+    "pl": {
+      "nom": "τα κλειδιά",
+      "gen": "των κλειδιών",
+      "acc": "τα κλειδιά"
+    }
+  },
+  "example": {
+    "el": "Έχασα το κλειδί μου.",
+    "ru": "Я потерял свой ключ."
+  },
+  "lemma_key": "κλειδί",
+  "surfaces": [
+    "κλειδιά"
+  ],
+  "msg_ids": [
+    125754
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

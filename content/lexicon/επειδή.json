@@ -1,0 +1,25 @@
+{
+  "lemma": "επειδή",
+  "translation": [
+    "потому что",
+    "так как"
+  ],
+  "pos": "adv",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Δεν πήγα επειδή ήμουν άρρωστος.",
+    "ru": "Я не пошёл, потому что был болен."
+  },
+  "lemma_key": "επειδή",
+  "surfaces": [
+    "Επειδή"
+  ],
+  "msg_ids": [
+    125756
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

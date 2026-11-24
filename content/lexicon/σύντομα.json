@@ -1,0 +1,25 @@
+{
+  "lemma": "σύντομα",
+  "translation": [
+    "скоро",
+    "кратко"
+  ],
+  "pos": "adv",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Θα τα πούμε σύντομα.",
+    "ru": "Скоро увидимся."
+  },
+  "lemma_key": "σύντομα",
+  "surfaces": [
+    "σύντομα"
+  ],
+  "msg_ids": [
+    125751
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

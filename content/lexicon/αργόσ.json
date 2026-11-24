@@ -1,0 +1,38 @@
+{
+  "lemma": "αργός",
+  "translation": [
+    "медленный",
+    "поздний"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "ος, -ή, -ό",
+  "forms": {
+    "m": {
+      "sg": "αργός",
+      "pl": "αργοί"
+    },
+    "f": {
+      "sg": "αργή",
+      "pl": "αργές"
+    },
+    "n": {
+      "sg": "αργό",
+      "pl": "αργά"
+    }
+  },
+  "example": {
+    "el": "Το τρένο είναι αργό.",
+    "ru": "Поезд медленный."
+  },
+  "lemma_key": "αργόσ",
+  "surfaces": [
+    "αργά"
+  ],
+  "msg_ids": [
+    125760
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}
