@@ -37,7 +37,9 @@
     123723,
     124124,
     124186,
-    125585
+    125585,
+    125914,
+    125936
   ],
   "model": "google/gemini-2.5-flash-lite",
   "proper_name": false,

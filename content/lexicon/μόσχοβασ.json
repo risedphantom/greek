@@ -1,0 +1,35 @@
+{
+  "lemma": "Μόσχοβας",
+  "translation": [
+    "москвич"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "-ας/-ες",
+  "forms": {
+    "sg": {
+      "nom": "ο Μόσχοβας",
+      "gen": "του Μόσχοβα",
+      "acc": "τον Μόσχοβα"
+    },
+    "pl": {
+      "nom": "οι Μόσχοβες",
+      "gen": "των Μόσχοβων",
+      "acc": "τους Μόσχοβες"
+    }
+  },
+  "example": {
+    "el": "Είναι Μόσχοβας.",
+    "ru": "Он москвич."
+  },
+  "lemma_key": "μόσχοβασ",
+  "surfaces": [
+    "Μόσχοβας"
+  ],
+  "msg_ids": [
+    125933
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

@@ -1,0 +1,37 @@
+{
+  "lemma": "ποτάμι",
+  "translation": [
+    "река"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ι/-ια",
+  "forms": {
+    "sg": {
+      "nom": "το ποτάμι",
+      "gen": "του ποταμιού",
+      "acc": "το ποτάμι"
+    },
+    "pl": {
+      "nom": "τα ποτάμια",
+      "gen": "των ποταμιών",
+      "acc": "τα ποτάμια"
+    }
+  },
+  "example": {
+    "el": "Το ποτάμι είναι βαθύ.",
+    "ru": "Река глубокая."
+  },
+  "lemma_key": "ποτάμι",
+  "surfaces": [
+    "ποτάμι",
+    "ποτάμια"
+  ],
+  "msg_ids": [
+    125914,
+    125933
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

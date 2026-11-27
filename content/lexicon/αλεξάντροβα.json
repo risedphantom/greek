@@ -1,0 +1,24 @@
+{
+  "lemma": "Αλεξάντροβα",
+  "translation": [
+    "Александрова"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η Αλεξάντροβα είναι εδώ.",
+    "ru": "Александрова здесь."
+  },
+  "lemma_key": "αλεξάντροβα",
+  "surfaces": [
+    "Αλεξάντροβα"
+  ],
+  "msg_ids": [
+    125933
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

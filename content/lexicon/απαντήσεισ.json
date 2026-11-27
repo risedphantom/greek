@@ -1,0 +1,35 @@
+{
+  "lemma": "απαντήσεις",
+  "translation": [
+    "ответы"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-η/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η απάντηση",
+      "gen": "της απάντησης",
+      "acc": "την απάντηση"
+    },
+    "pl": {
+      "nom": "οι απαντήσεις",
+      "gen": "των απαντήσεων",
+      "acc": "τις απαντήσεις"
+    }
+  },
+  "example": {
+    "el": "Δώσε μου τις απαντήσεις.",
+    "ru": "Дай мне ответы."
+  },
+  "lemma_key": "απαντήσεισ",
+  "surfaces": [
+    "απαντήσεις"
+  ],
+  "msg_ids": [
+    125913
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

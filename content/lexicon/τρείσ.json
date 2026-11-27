@@ -1,0 +1,24 @@
+{
+  "lemma": "τρείς",
+  "translation": [
+    "три"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Έχω τρεις αδελφές.",
+    "ru": "У меня три сестры."
+  },
+  "lemma_key": "τρείσ",
+  "surfaces": [
+    "τρεις"
+  ],
+  "msg_ids": [
+    125914
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

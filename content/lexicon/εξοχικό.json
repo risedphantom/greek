@@ -1,0 +1,36 @@
+{
+  "lemma": "εξοχικό",
+  "translation": [
+    "загородный дом",
+    "дача"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ό/-ά",
+  "forms": {
+    "sg": {
+      "nom": "το εξοχικό",
+      "gen": "του εξοχικού",
+      "acc": "το εξοχικό"
+    },
+    "pl": {
+      "nom": "τα εξοχικά",
+      "gen": "των εξοχικών",
+      "acc": "τα εξοχικά"
+    }
+  },
+  "example": {
+    "el": "Έχω ένα εξοχικό.",
+    "ru": "У меня есть дача."
+  },
+  "lemma_key": "εξοχικό",
+  "surfaces": [
+    "εξοχικό"
+  ],
+  "msg_ids": [
+    125913
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

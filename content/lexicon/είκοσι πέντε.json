@@ -1,0 +1,24 @@
+{
+  "lemma": "είκοσι πέντε",
+  "translation": [
+    "двадцать пять"
+  ],
+  "pos": "phrase",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Είναι είκοσι πέντε.",
+    "ru": "Ему двадцать пять."
+  },
+  "lemma_key": "είκοσι πέντε",
+  "surfaces": [
+    "είκοσι πέντε"
+  ],
+  "msg_ids": [
+    125914
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

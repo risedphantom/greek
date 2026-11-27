@@ -1,0 +1,25 @@
+{
+  "lemma": "πίσω",
+  "translation": [
+    "позади",
+    "назад"
+  ],
+  "pos": "adv",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Το σπίτι είναι πίσω.",
+    "ru": "Дом позади."
+  },
+  "lemma_key": "πίσω",
+  "surfaces": [
+    "πίσω"
+  ],
+  "msg_ids": [
+    125934
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

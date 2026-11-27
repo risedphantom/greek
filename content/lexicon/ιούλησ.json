@@ -1,0 +1,35 @@
+{
+  "lemma": "Ιούλης",
+  "translation": [
+    "июль"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "-ης/-ηδες",
+  "forms": {
+    "sg": {
+      "nom": "ο Ιούλης",
+      "gen": "του Ιούλη",
+      "acc": "τον Ιούλη"
+    },
+    "pl": {
+      "nom": "οι Ιούληδες",
+      "gen": "των Ιούληδων",
+      "acc": "τους Ιούληδες"
+    }
+  },
+  "example": {
+    "el": "Τον Αύγουστο πάμε διακοπές.",
+    "ru": "В августе мы едем в отпуск."
+  },
+  "lemma_key": "ιούλησ",
+  "surfaces": [
+    "Ιούλης"
+  ],
+  "msg_ids": [
+    125914
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

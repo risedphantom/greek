@@ -1,0 +1,35 @@
+{
+  "lemma": "φύλλο",
+  "translation": [
+    "лист"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ο/-α",
+  "forms": {
+    "sg": {
+      "nom": "το φύλλο",
+      "gen": "του φύλλου",
+      "acc": "το φύλλο"
+    },
+    "pl": {
+      "nom": "τα φύλλα",
+      "gen": "των φύλλων",
+      "acc": "τα φύλλα"
+    }
+  },
+  "example": {
+    "el": "Έπεσε ένα φύλλο από το δέντρο.",
+    "ru": "Лист упал с дерева."
+  },
+  "lemma_key": "φύλλο",
+  "surfaces": [
+    "φύλλα"
+  ],
+  "msg_ids": [
+    125913
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}
