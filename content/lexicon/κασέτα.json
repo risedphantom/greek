@@ -1,0 +1,35 @@
+{
+  "lemma": "κασέτα",
+  "translation": [
+    "кассета"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-α/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η κασέτα",
+      "gen": "της κασέτας",
+      "acc": "την κασέτα"
+    },
+    "pl": {
+      "nom": "οι κασέτες",
+      "gen": "των κασετών",
+      "acc": "τις κασέτες"
+    }
+  },
+  "example": {
+    "el": "Αγόρασα μια νέα κασέτα.",
+    "ru": "Я купил новую кассету."
+  },
+  "lemma_key": "κασέτα",
+  "surfaces": [
+    "κασέτες"
+  ],
+  "msg_ids": [
+    126212
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

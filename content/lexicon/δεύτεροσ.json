@@ -1,0 +1,37 @@
+{
+  "lemma": "δεύτερος",
+  "translation": [
+    "второй"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "-ος, -η, -ο",
+  "forms": {
+    "m": {
+      "sg": "δεύτερος",
+      "pl": "δεύτεροι"
+    },
+    "f": {
+      "sg": "δεύτερη",
+      "pl": "δεύτερες"
+    },
+    "n": {
+      "sg": "δεύτερο",
+      "pl": "δεύτερα"
+    }
+  },
+  "example": {
+    "el": "Είναι ο δεύτερος γιος μου.",
+    "ru": "Это мой второй сын."
+  },
+  "lemma_key": "δεύτεροσ",
+  "surfaces": [
+    "δεύτερος"
+  ],
+  "msg_ids": [
+    126132
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

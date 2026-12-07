@@ -1,0 +1,37 @@
+{
+  "lemma": "αυριανός",
+  "translation": [
+    "завтрашний"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "ος, η, ο",
+  "forms": {
+    "m": {
+      "sg": "αυριανός",
+      "pl": "αυριανοί"
+    },
+    "f": {
+      "sg": "αυριανή",
+      "pl": "αυριανές"
+    },
+    "n": {
+      "sg": "αυριανό",
+      "pl": "αυριανά"
+    }
+  },
+  "example": {
+    "el": "Έχουμε αυριανό μάθημα.",
+    "ru": "У нас завтрашний урок."
+  },
+  "lemma_key": "αυριανόσ",
+  "surfaces": [
+    "αυριανός"
+  ],
+  "msg_ids": [
+    126131
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

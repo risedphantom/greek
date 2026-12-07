@@ -1,0 +1,35 @@
+{
+  "lemma": "σαλάτα",
+  "translation": [
+    "салат"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-α/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η σαλάτα",
+      "gen": "της σαλάτας",
+      "acc": "τη σαλάτα"
+    },
+    "pl": {
+      "nom": "οι σαλάτες",
+      "gen": "των σαλατών",
+      "acc": "τις σαλάτες"
+    }
+  },
+  "example": {
+    "el": "Θέλω μια σαλάτα.",
+    "ru": "Я хочу салат."
+  },
+  "lemma_key": "σαλάτα",
+  "surfaces": [
+    "σαλάτα"
+  ],
+  "msg_ids": [
+    126212
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

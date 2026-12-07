@@ -1,0 +1,24 @@
+{
+  "lemma": "οκτώ",
+  "translation": [
+    "восемь"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Έχουμε οκτώ μαθητές.",
+    "ru": "У нас восемь учеников."
+  },
+  "lemma_key": "οκτώ",
+  "surfaces": [
+    "Οκτώ"
+  ],
+  "msg_ids": [
+    126212
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

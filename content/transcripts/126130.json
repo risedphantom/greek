@@ -1,0 +1,47 @@
+{
+  "msg_id": 126130,
+  "source": "photo",
+  "kind": "grammar",
+  "title": "Частица να",
+  "body_md": "## να\n\nПомогает выразить желание, цель или побуждение.\n\n— Να φάμε!\nДавайте поедим!\n\n— Θέλω να φύγω\nЯ хочу уйти\n\n— Πρέπει να διαβάσεις\nТебе нужно позаниматься / почитать",
+  "greek_words": [
+    {
+      "lemma": "τρώγω",
+      "pos": "verb",
+      "surface": [
+        "φάμε"
+      ]
+    },
+    {
+      "lemma": "θέλω",
+      "pos": "verb",
+      "surface": [
+        "θέλω"
+      ]
+    },
+    {
+      "lemma": "φεύγω",
+      "pos": "verb",
+      "surface": [
+        "φύγω"
+      ]
+    },
+    {
+      "lemma": "πρέπει",
+      "pos": "verb",
+      "surface": [
+        "πρέπει"
+      ]
+    },
+    {
+      "lemma": "διαβάζω",
+      "pos": "verb",
+      "surface": [
+        "διαβάσεις"
+      ]
+    }
+  ],
+  "topic_hint": "Частица να",
+  "confidence": 1.0,
+  "model": "google/gemini-3.5-flash-lite"
+}

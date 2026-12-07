@@ -1,0 +1,36 @@
+{
+  "lemma": "εργασία",
+  "translation": [
+    "работа",
+    "задание"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "-α/-ες",
+  "forms": {
+    "sg": {
+      "nom": "η εργασία",
+      "gen": "της εργασίας",
+      "acc": "την εργασία"
+    },
+    "pl": {
+      "nom": "οι εργασίες",
+      "gen": "των εργασιών",
+      "acc": "τις εργασίες"
+    }
+  },
+  "example": {
+    "el": "Η εργασία μου είναι δύσκολη.",
+    "ru": "Моя работа сложная."
+  },
+  "lemma_key": "εργασία",
+  "surfaces": [
+    "εργασία"
+  ],
+  "msg_ids": [
+    126238
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

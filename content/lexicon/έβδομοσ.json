@@ -1,0 +1,37 @@
+{
+  "lemma": "έβδομος",
+  "translation": [
+    "седьмой"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "-ος, -η, -ο",
+  "forms": {
+    "m": {
+      "sg": "έβδομος",
+      "pl": "έβδομοι"
+    },
+    "f": {
+      "sg": "έβδομη",
+      "pl": "έβδομες"
+    },
+    "n": {
+      "sg": "έβδομο",
+      "pl": "έβδομα"
+    }
+  },
+  "example": {
+    "el": "Είναι η έβδομη μέρα.",
+    "ru": "Это седьмой день."
+  },
+  "lemma_key": "έβδομοσ",
+  "surfaces": [
+    "έβδομος"
+  ],
+  "msg_ids": [
+    126132
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

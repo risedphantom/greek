@@ -1,0 +1,24 @@
+{
+  "lemma": "Αντωνιάδης",
+  "translation": [
+    "Антониадис"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο κύριος Αντωνιάδης είναι γιατρός.",
+    "ru": "Господин Антониадис - врач."
+  },
+  "lemma_key": "αντωνιάδησ",
+  "surfaces": [
+    "Αντωνιάδης"
+  ],
+  "msg_ids": [
+    126237
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

@@ -1,0 +1,36 @@
+{
+  "lemma": "γλυκό",
+  "translation": [
+    "сладость",
+    "десерт"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ό/-ά",
+  "forms": {
+    "sg": {
+      "nom": "το γλυκό",
+      "gen": "του γλυκού",
+      "acc": "το γλυκό"
+    },
+    "pl": {
+      "nom": "τα γλυκά",
+      "gen": "των γλυκών",
+      "acc": "τα γλυκά"
+    }
+  },
+  "example": {
+    "el": "Έφαγα ένα νόστιμο γλυκό.",
+    "ru": "Я съел вкусный десерт."
+  },
+  "lemma_key": "γλυκό",
+  "surfaces": [
+    "γλυκό"
+  ],
+  "msg_ids": [
+    126124
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

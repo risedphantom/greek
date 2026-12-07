@@ -1,0 +1,24 @@
+{
+  "lemma": "εκεῖ",
+  "translation": [
+    "там"
+  ],
+  "pos": "adv",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Το σπίτι είναι εκεί.",
+    "ru": "Дом там."
+  },
+  "lemma_key": "εκεῖ",
+  "surfaces": [
+    "ἐκεῖ"
+  ],
+  "msg_ids": [
+    126212
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

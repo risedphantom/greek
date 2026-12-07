@@ -1,0 +1,36 @@
+{
+  "lemma": "λάδι",
+  "translation": [
+    "масло",
+    "масло (растительное)"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ι/-ια",
+  "forms": {
+    "sg": {
+      "nom": "το λάδι",
+      "gen": "του λαδιού",
+      "acc": "το λάδι"
+    },
+    "pl": {
+      "nom": "τα λάδια",
+      "gen": "των λαδιών",
+      "acc": "τα λάδια"
+    }
+  },
+  "example": {
+    "el": "Χρειάζομαι λάδι για τη σαλάτα.",
+    "ru": "Мне нужно масло для салата."
+  },
+  "lemma_key": "λάδι",
+  "surfaces": [
+    "λάδι"
+  ],
+  "msg_ids": [
+    126212
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

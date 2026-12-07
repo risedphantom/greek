@@ -1,0 +1,35 @@
+{
+  "lemma": "ταβάνι",
+  "translation": [
+    "потолок"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ι/-ια",
+  "forms": {
+    "sg": {
+      "nom": "το ταβάνι",
+      "gen": "του ταβανιού",
+      "acc": "το ταβάνι"
+    },
+    "pl": {
+      "nom": "τα ταβάνια",
+      "gen": "των ταβανιών",
+      "acc": "τα ταβάνια"
+    }
+  },
+  "example": {
+    "el": "Το ταβάνι είναι ψηλό.",
+    "ru": "Потолок высокий."
+  },
+  "lemma_key": "ταβάνι",
+  "surfaces": [
+    "ταβάνι"
+  ],
+  "msg_ids": [
+    126237
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

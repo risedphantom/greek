@@ -1,0 +1,35 @@
+{
+  "lemma": "κουτάλι",
+  "translation": [
+    "ложка"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ι/-ια",
+  "forms": {
+    "sg": {
+      "nom": "το κουτάλι",
+      "gen": "του κουταλιού",
+      "acc": "το κουτάλι"
+    },
+    "pl": {
+      "nom": "τα κουτάλια",
+      "gen": "των κουταλιών",
+      "acc": "τα κουτάλια"
+    }
+  },
+  "example": {
+    "el": "Δώσε μου ένα κουτάλι.",
+    "ru": "Дай мне ложку."
+  },
+  "lemma_key": "κουτάλι",
+  "surfaces": [
+    "κουτάλια"
+  ],
+  "msg_ids": [
+    126238
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

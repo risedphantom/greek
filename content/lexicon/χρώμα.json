@@ -1,0 +1,35 @@
+{
+  "lemma": "χρώμα",
+  "translation": [
+    "цвет"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-α/-η",
+  "forms": {
+    "sg": {
+      "nom": "το χρώμα",
+      "gen": "του χρώματος",
+      "acc": "το χρώμα"
+    },
+    "pl": {
+      "nom": "τα χρώματα",
+      "gen": "των χρωμάτων",
+      "acc": "τα χρώματα"
+    }
+  },
+  "example": {
+    "el": "Τι χρώμα σου αρέσει;",
+    "ru": "Какой цвет тебе нравится?"
+  },
+  "lemma_key": "χρώμα",
+  "surfaces": [
+    "χρώμα"
+  ],
+  "msg_ids": [
+    126237
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

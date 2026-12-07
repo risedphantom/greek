@@ -1,0 +1,37 @@
+{
+  "lemma": "τέταρτος",
+  "translation": [
+    "четвертый"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "-ος, -η, -ο",
+  "forms": {
+    "m": {
+      "sg": "τέταρτος",
+      "pl": "τέταρτοι"
+    },
+    "f": {
+      "sg": "τέταρτη",
+      "pl": "τέταρτες"
+    },
+    "n": {
+      "sg": "τέταρτο",
+      "pl": "τέταρτα"
+    }
+  },
+  "example": {
+    "el": "Είναι η τέταρτη φορά.",
+    "ru": "Это четвертый раз."
+  },
+  "lemma_key": "τέταρτοσ",
+  "surfaces": [
+    "τέταρτος"
+  ],
+  "msg_ids": [
+    126132
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

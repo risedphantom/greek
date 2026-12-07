@@ -1,0 +1,26 @@
+{
+  "lemma": "άρα",
+  "translation": [
+    "следовательно",
+    "значит"
+  ],
+  "pos": "adv",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Δεν ήρθες, άρα δεν ξέρεις.",
+    "ru": "Ты не пришел, значит, не знаешь."
+  },
+  "lemma_key": "άρα",
+  "surfaces": [
+    "άρα",
+    "ἄρα"
+  ],
+  "msg_ids": [
+    126124
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

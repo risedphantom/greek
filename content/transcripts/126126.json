@@ -1,0 +1,40 @@
+{
+  "msg_id": 126126,
+  "source": "photo",
+  "kind": "grammar",
+  "title": "Отрицательная частица δεν",
+  "body_md": "# δεν\nПомогает сказать «не».\n\nΔεν πεινάω\nЯ не голоден / не голодна\n\n— Δεν ξέρω\nЯ не знаю\n\n— Δεν θέλω άλλο\nЯ больше не хочу",
+  "greek_words": [
+    {
+      "lemma": "πεινάω",
+      "pos": "verb",
+      "surface": [
+        "πεινάω"
+      ]
+    },
+    {
+      "lemma": "ξέρω",
+      "pos": "verb",
+      "surface": [
+        "ξέρω"
+      ]
+    },
+    {
+      "lemma": "θέλω",
+      "pos": "verb",
+      "surface": [
+        "θέλω"
+      ]
+    },
+    {
+      "lemma": "άλλος",
+      "pos": "adj",
+      "surface": [
+        "ἄλλο"
+      ]
+    }
+  ],
+  "topic_hint": "Отрицательная частица δεν",
+  "confidence": 1.0,
+  "model": "google/gemini-3.5-flash-lite"
+}

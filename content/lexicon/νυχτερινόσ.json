@@ -1,0 +1,37 @@
+{
+  "lemma": "νυχτερινός",
+  "translation": [
+    "ночной"
+  ],
+  "pos": "adj",
+  "gender": null,
+  "class": "ος, η, ο",
+  "forms": {
+    "m": {
+      "sg": "νυχτερινός",
+      "pl": "νυχτερινοί"
+    },
+    "f": {
+      "sg": "νυχτερινή",
+      "pl": "νυχτερινές"
+    },
+    "n": {
+      "sg": "νυχτερινό",
+      "pl": "νυχτερινά"
+    }
+  },
+  "example": {
+    "el": "Έχει νυχτερινή βάρδια.",
+    "ru": "У него ночная смена."
+  },
+  "lemma_key": "νυχτερινόσ",
+  "surfaces": [
+    "νυχτερινός"
+  ],
+  "msg_ids": [
+    126131
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

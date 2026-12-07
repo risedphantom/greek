@@ -1,0 +1,24 @@
+{
+  "lemma": "Μπράουν",
+  "translation": [
+    "Браун"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η κυρία Μπράουν είναι καθηγήτρια.",
+    "ru": "Госпожа Браун - профессор."
+  },
+  "lemma_key": "μπράουν",
+  "surfaces": [
+    "Μπράουν"
+  ],
+  "msg_ids": [
+    126237
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

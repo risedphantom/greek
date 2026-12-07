@@ -1,0 +1,35 @@
+{
+  "lemma": "γονιός",
+  "translation": [
+    "родитель"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "ός/-είς",
+  "forms": {
+    "sg": {
+      "nom": "ο γονιός",
+      "gen": "του γονιού",
+      "acc": "τον γονιό"
+    },
+    "pl": {
+      "nom": "οι γονείς",
+      "gen": "των γονέων",
+      "acc": "τους γονείς"
+    }
+  },
+  "example": {
+    "el": "Οι γονείς μου μένουν στην Αθήνα.",
+    "ru": "Мои родители живут в Афинах."
+  },
+  "lemma_key": "γονιόσ",
+  "surfaces": [
+    "γονείς"
+  ],
+  "msg_ids": [
+    126238
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

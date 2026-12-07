@@ -1,0 +1,35 @@
+{
+  "lemma": "φασίστας",
+  "translation": [
+    "фашист"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "-ας/-ες",
+  "forms": {
+    "sg": {
+      "nom": "ο φασίστας",
+      "gen": "του φασίστα",
+      "acc": "τον φασίστα"
+    },
+    "pl": {
+      "nom": "οι φασίστες",
+      "gen": "των φασιστών",
+      "acc": "τους φασίστες"
+    }
+  },
+  "example": {
+    "el": "Ο φασίστας έφυγε.",
+    "ru": "Фашист ушел."
+  },
+  "lemma_key": "φασίστασ",
+  "surfaces": [
+    "фасистов"
+  ],
+  "msg_ids": [
+    126206
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}
