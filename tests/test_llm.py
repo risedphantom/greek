@@ -164,7 +164,7 @@ def test_non_dict_error_is_bad_output(respx_mock, client):
         call(client)
 
 
-@pytest.mark.parametrize("status", [401, 402, 403])
+@pytest.mark.parametrize("status", [401, 402, 403, 404])
 @respx.mock(base_url=BASE)
 def test_401_raises_auth_error_without_retry(respx_mock, client, sleeps, status):
     route = respx_mock.post("/chat/completions").mock(return_value=httpx.Response(status))
@@ -197,3 +197,12 @@ def test_concatenated_json_objects_are_merged():
     assert _loads_concatenated('{"a": 1}') == {"a": 1}
     with pytest.raises(json.JSONDecodeError):
         _loads_concatenated('{"a": 1} [2]')
+
+
+@respx.mock(base_url=BASE)
+def test_stray_backslash_in_reply_is_repaired(respx_mock, client):
+    content = '{"body_md": "окончание \\ος и \\(x\\)", "ok": "a\\"b\\n"}'
+    respx_mock.post("/chat/completions").mock(
+        return_value=httpx.Response(200, json={"choices": [{"message": {"content": content}}]})
+    )
+    assert call(client) == {"body_md": "окончание \\ος и \\(x\\)", "ok": 'a"b\n'}

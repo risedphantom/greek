@@ -43,8 +43,8 @@ def main() -> int:
     settings = load_settings()
     try:
         result = run(settings, fetch=not args.no_fetch, limit=args.limit, dry_run=args.dry_run)
-    except LLMAuthError:
-        print("OpenRouter: ошибка авторизации/кредитов")
+    except LLMAuthError as exc:
+        print(f"OpenRouter: ошибка авторизации/кредитов/модели: {exc}")
         return 3
     except FetchError as exc:
         print(f"Telegram: {exc}")

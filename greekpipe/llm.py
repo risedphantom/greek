@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import base64
 import json
+import re
 import time
 from pathlib import Path
 
@@ -10,7 +11,8 @@ import httpx
 
 REFERER = "https://github.com/risedphantom/greek"
 TITLE = "greek-course-companion"
-AUTH_CODES = (401, 402, 403)
+_BAD_ESCAPE = re.compile(r'\\\\|\\(?!["/bfnrtu])')  # keep "\\\\" pairs, double lone ones
+AUTH_CODES = (401, 402, 403, 404)  # 404: model retired on OpenRouter
 
 
 class LLMError(Exception):
@@ -91,10 +93,15 @@ class LLMClient:
             raise LLMBadOutput(f"{schema_name}: malformed reply ({e!r})") from e
         if not isinstance(content, str):
             raise LLMBadOutput(f"{schema_name}: empty or non-text content")
+        text = _strip_fences(content)
         try:
-            parsed = _loads_concatenated(_strip_fences(content))
+            parsed = _loads_concatenated(text)
         except json.JSONDecodeError as e:
-            raise LLMBadOutput(f"{schema_name}: reply is not valid JSON ({e})") from e
+            try:
+                # Models sometimes write stray backslashes (\( … \), \ος) inside strings.
+                parsed = _loads_concatenated(_BAD_ESCAPE.sub(lambda m: "\\\\", text))
+            except json.JSONDecodeError:
+                raise LLMBadOutput(f"{schema_name}: reply is not valid JSON ({e})") from e
         if not isinstance(parsed, dict):
             raise LLMBadOutput(f"{schema_name}: reply is not a JSON object")
         return parsed

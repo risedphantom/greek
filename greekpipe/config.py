@@ -5,7 +5,7 @@ from pathlib import Path
 
 from dotenv import dotenv_values
 
-DEFAULT_VISION_MODEL = "google/gemini-2.5-flash"
+DEFAULT_VISION_MODEL = "google/gemini-3.5-flash-lite"
 DEFAULT_TEXT_MODEL = "google/gemini-2.5-flash-lite"
 
 _PUNCTUATION = dict.fromkeys(map(ord, ';,.!?«»–—()[]:"\'…·'))

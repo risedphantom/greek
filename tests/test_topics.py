@@ -19,7 +19,7 @@ def taxonomy():
 def test_groups_in_fixed_order(taxonomy):
     assert [g["id"] for g in taxonomy.groups] == [
         "verb", "noun", "article", "pronoun", "adj", "prep",
-        "adverb", "lexis", "texts", "audio", "new",
+        "adverb", "particles", "lexis", "texts", "audio", "new",
     ]
     assert taxonomy.topic("prep-se")["title"] == "Предлог σε"
     assert taxonomy.topic("missing") is None

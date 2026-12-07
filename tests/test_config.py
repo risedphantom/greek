@@ -21,7 +21,7 @@ def test_load_settings_defaults_models(tmp_path, monkeypatch):
     monkeypatch.delenv("OR_TEXT_MODEL", raising=False)
     (tmp_path / ".env").write_text(ENV)
     s = load_settings(tmp_path)
-    assert s.or_vision_model == "google/gemini-2.5-flash"
+    assert s.or_vision_model == "google/gemini-3.5-flash-lite"
     assert s.or_text_model == "google/gemini-2.5-flash-lite"
     assert s.tg_chat_id == -100123
     assert s.tg_api_id == 12345
