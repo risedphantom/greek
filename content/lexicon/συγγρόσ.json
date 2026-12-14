@@ -1,0 +1,24 @@
+{
+  "lemma": "Συγγρός",
+  "translation": [
+    "Сингрос"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο Συγγρός ήταν πλούσιος Έλληνας.",
+    "ru": "Сингрос был богатым греком."
+  },
+  "lemma_key": "συγγρόσ",
+  "surfaces": [
+    "ΣΥΓΓΡΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

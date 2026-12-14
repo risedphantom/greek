@@ -1,0 +1,36 @@
+{
+  "lemma": "άλσος",
+  "translation": [
+    "роща",
+    "парк"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "ος/η",
+  "forms": {
+    "sg": {
+      "nom": "το άλσος",
+      "gen": "του άλσους",
+      "acc": "το άλσος"
+    },
+    "pl": {
+      "nom": "τα άλση",
+      "gen": "των αλσών",
+      "acc": "τα άλση"
+    }
+  },
+  "example": {
+    "el": "Πήγαμε μια βόλτα στο άλσος.",
+    "ru": "Мы пошли прогуляться в рощу."
+  },
+  "lemma_key": "άλσοσ",
+  "surfaces": [
+    "ΑΛΣΟΣ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

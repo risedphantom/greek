@@ -1,0 +1,11 @@
+{
+  "msg_id": 126516,
+  "source": "text",
+  "kind": "chat",
+  "title": "Организационное сообщение",
+  "body_md": "спишемся завтра, у нас почти пропал и инет",
+  "greek_words": [],
+  "topic_hint": "",
+  "confidence": 1.0,
+  "model": "google/gemini-2.5-flash-lite"
+}

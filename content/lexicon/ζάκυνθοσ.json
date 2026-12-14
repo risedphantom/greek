@@ -1,0 +1,24 @@
+{
+  "lemma": "Ζάκυνθος",
+  "translation": [
+    "Закинф"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η Ζάκυνθος είναι ένα όμορφο νησί.",
+    "ru": "Закинф — красивый остров."
+  },
+  "lemma_key": "ζάκυνθοσ",
+  "surfaces": [
+    "ΖΑΚΥΝΘΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

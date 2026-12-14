@@ -1,0 +1,36 @@
+{
+  "lemma": "λαϊκή",
+  "translation": [
+    "народный",
+    "рынок"
+  ],
+  "pos": "noun",
+  "gender": "f",
+  "class": "ή/-ές",
+  "forms": {
+    "sg": {
+      "nom": "η λαϊκή",
+      "gen": "της λαϊκής",
+      "acc": "τη λαϊκή"
+    },
+    "pl": {
+      "nom": "οι λαϊκές",
+      "gen": "των λαϊκών",
+      "acc": "τις λαϊκές"
+    }
+  },
+  "example": {
+    "el": "Πάμε στη λαϊκή αγορά.",
+    "ru": "Пойдём на рынок."
+  },
+  "lemma_key": "λαϊκή",
+  "surfaces": [
+    "λαϊκή"
+  ],
+  "msg_ids": [
+    126429
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

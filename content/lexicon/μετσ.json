@@ -1,0 +1,24 @@
+{
+  "lemma": "Μετς",
+  "translation": [
+    "Метс (район Афин)"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Μένω στα Μέτς.",
+    "ru": "Я живу в Метсе."
+  },
+  "lemma_key": "μετσ",
+  "surfaces": [
+    "ΜΕΤΣ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

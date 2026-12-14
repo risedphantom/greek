@@ -1,0 +1,24 @@
+{
+  "lemma": "Νικόλαος",
+  "translation": [
+    "Николай"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο Νικόλαος είναι ένα συνηθισμένο όνομα.",
+    "ru": "Николай — распространенное имя."
+  },
+  "lemma_key": "νικόλαοσ",
+  "surfaces": [
+    "ΝΙΚΟΛΑΟΣ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

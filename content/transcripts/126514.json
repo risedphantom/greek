@@ -1,0 +1,11 @@
+{
+  "msg_id": 126514,
+  "source": "text",
+  "kind": "chat",
+  "title": "Перенос занятия",
+  "body_md": "Ребята, у нас так и не включили свет пока.\nДавайте перенесём занятие",
+  "greek_words": [],
+  "topic_hint": "",
+  "confidence": 1.0,
+  "model": "google/gemini-2.5-flash-lite"
+}

@@ -1,0 +1,24 @@
+{
+  "lemma": "Άγιος Δημήτριος",
+  "translation": [
+    "Святой Димитрий"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο Άγιος Δημήτριος είναι προστάτης της Θεσσαλονίκης.",
+    "ru": "Святой Димитрий — покровитель Салоник."
+  },
+  "lemma_key": "άγιοσ δημήτριοσ",
+  "surfaces": [
+    "Άγιος Δημήτριος"
+  ],
+  "msg_ids": [
+    126429
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

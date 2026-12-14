@@ -1,0 +1,24 @@
+{
+  "lemma": "Φιλόλαος",
+  "translation": [
+    "Филолай"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο Φιλόλαος ήταν αρχαίος Έλληνας φιλόσοφος.",
+    "ru": "Филолай был древнегреческим философом."
+  },
+  "lemma_key": "φιλόλαοσ",
+  "surfaces": [
+    "ΦΙΛΟΛΑΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

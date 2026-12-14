@@ -1,0 +1,24 @@
+{
+  "lemma": "Νέο Φάληρο",
+  "translation": [
+    "Нео Фалиро (район Пирея)"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ζω στο Νέο Φάληρο.",
+    "ru": "Я живу в Нео Фалиро."
+  },
+  "lemma_key": "νέο φάληρο",
+  "surfaces": [
+    "Νέο Φάληρο"
+  ],
+  "msg_ids": [
+    126429
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

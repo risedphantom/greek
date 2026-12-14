@@ -1,0 +1,24 @@
+{
+  "lemma": "Σκύρος",
+  "translation": [
+    "Скирос"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Πήγαμε διακοπές στη Σκύρο.",
+    "ru": "Мы поехали в отпуск на Скирос."
+  },
+  "lemma_key": "σκύροσ",
+  "surfaces": [
+    "ΣΚΥΡΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

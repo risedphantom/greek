@@ -1,0 +1,24 @@
+{
+  "lemma": "Επτάνησος",
+  "translation": [
+    "Ионические острова"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η Κέρκυρα είναι μέρος της Επτανήσου.",
+    "ru": "Керкира — часть Ионических островов."
+  },
+  "lemma_key": "επτάνησοσ",
+  "surfaces": [
+    "ΕΠΤΑΝΗΣΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

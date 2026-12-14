@@ -1,0 +1,24 @@
+{
+  "lemma": "Σπυρίδων",
+  "translation": [
+    "Спиридон"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Το όνομά μου είναι Σπυρίδων.",
+    "ru": "Меня зовут Спиридон."
+  },
+  "lemma_key": "σπυρίδων",
+  "surfaces": [
+    "ΣΠΥΡΙΔΩΝ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

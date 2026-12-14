@@ -1,0 +1,11 @@
+{
+  "msg_id": 126512,
+  "source": "text",
+  "kind": "chat",
+  "title": "Обновление статуса",
+  "body_md": "Нам вчера ночью дали. Сутки не было, а сегодня в 2 часа дня опять отключили. Пока нет",
+  "greek_words": [],
+  "topic_hint": "",
+  "confidence": 1.0,
+  "model": "google/gemini-2.5-flash-lite"
+}

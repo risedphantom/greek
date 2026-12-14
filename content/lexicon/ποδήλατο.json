@@ -1,0 +1,35 @@
+{
+  "lemma": "ποδήλατο",
+  "translation": [
+    "велосипед"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-ο/-α",
+  "forms": {
+    "sg": {
+      "nom": "το ποδήλατο",
+      "gen": "του ποδήλατου",
+      "acc": "το ποδήλατο"
+    },
+    "pl": {
+      "nom": "τα ποδήλατα",
+      "gen": "των ποδήλατων",
+      "acc": "τα ποδήλατα"
+    }
+  },
+  "example": {
+    "el": "Θέλω να αγοράσω ένα ποδήλατο.",
+    "ru": "Я хочу купить велосипед."
+  },
+  "lemma_key": "ποδήλατο",
+  "surfaces": [
+    "ποδήλατο"
+  ],
+  "msg_ids": [
+    126429
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

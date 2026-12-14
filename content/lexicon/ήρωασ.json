@@ -1,0 +1,35 @@
+{
+  "lemma": "ήρωας",
+  "translation": [
+    "герой"
+  ],
+  "pos": "noun",
+  "gender": "m",
+  "class": "ας/-α",
+  "forms": {
+    "sg": {
+      "nom": "ο ήρωας",
+      "gen": "του ήρωα",
+      "acc": "τον ήρωα"
+    },
+    "pl": {
+      "nom": "οι ήρωες",
+      "gen": "των ηρώων",
+      "acc": "τους ήρωες"
+    }
+  },
+  "example": {
+    "el": "Ο Αχιλλέας ήταν ένας μεγάλος ήρωας.",
+    "ru": "Ахиллес был великим героем."
+  },
+  "lemma_key": "ήρωασ",
+  "surfaces": [
+    "ΗΡΩΩΝ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

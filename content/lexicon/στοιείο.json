@@ -1,0 +1,36 @@
+{
+  "lemma": "στοιείο",
+  "translation": [
+    "элемент",
+    "данные"
+  ],
+  "pos": "noun",
+  "gender": "n",
+  "class": "-είο/-εία",
+  "forms": {
+    "sg": {
+      "nom": "το στοιχείο",
+      "gen": "του στοιχείου",
+      "acc": "το στοιχείο"
+    },
+    "pl": {
+      "nom": "τα στοιχεία",
+      "gen": "των στοιχείων",
+      "acc": "τα στοιχεία"
+    }
+  },
+  "example": {
+    "el": "Έχουμε νέα στοιχεία.",
+    "ru": "У нас есть новые данные."
+  },
+  "lemma_key": "στοιείο",
+  "surfaces": [
+    "στοιχεία"
+  ],
+  "msg_ids": [
+    126549
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": false,
+  "needs_review": false
+}

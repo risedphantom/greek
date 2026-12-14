@@ -1,0 +1,24 @@
+{
+  "lemma": "Λεύκιππος",
+  "translation": [
+    "Левкипп"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Ο Λεύκιππος ήταν αρχαίος Έλληνας φιλόσοφος.",
+    "ru": "Левкипп был древнегреческим философом."
+  },
+  "lemma_key": "λεύκιπποσ",
+  "surfaces": [
+    "ΛΕΥΚΙΠΠΟΥ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

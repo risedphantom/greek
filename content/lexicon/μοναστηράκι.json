@@ -1,0 +1,25 @@
+{
+  "lemma": "Μοναστηράκι",
+  "translation": [
+    "Монастираки (район Афин)"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Το Μοναστηράκι είναι πολύ τουριστικό.",
+    "ru": "Монастираки очень туристическое место."
+  },
+  "lemma_key": "μοναστηράκι",
+  "surfaces": [
+    "Μοναστηράki",
+    "Μοναστηράκι"
+  ],
+  "msg_ids": [
+    126429
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}

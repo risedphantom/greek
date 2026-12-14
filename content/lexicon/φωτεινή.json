@@ -1,0 +1,24 @@
+{
+  "lemma": "Φωτεινή",
+  "translation": [
+    "Фотини"
+  ],
+  "pos": "other",
+  "gender": null,
+  "class": null,
+  "forms": {},
+  "example": {
+    "el": "Η Φωτεινή είναι το όνομά μου.",
+    "ru": "Меня зовут Фотини."
+  },
+  "lemma_key": "φωτεινή",
+  "surfaces": [
+    "ΦΩΤΕΙΝΗ"
+  ],
+  "msg_ids": [
+    126428
+  ],
+  "model": "google/gemini-2.5-flash-lite",
+  "proper_name": true,
+  "needs_review": false
+}
