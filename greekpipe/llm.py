@@ -156,7 +156,7 @@ def _loads_concatenated(text: str):
     """Parse a reply; models sometimes emit several JSON objects back to back
     (e.g. a lexicon batch split into two {"entries": [...]}). Merge them:
     list values are concatenated, other keys keep their first value."""
-    decoder = json.JSONDecoder()
+    decoder = json.JSONDecoder(strict=False)  # allow raw newlines/tabs inside strings
     text = text.strip()
     values, pos = [], 0
     while pos < len(text):

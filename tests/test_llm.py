@@ -206,3 +206,8 @@ def test_stray_backslash_in_reply_is_repaired(respx_mock, client):
         return_value=httpx.Response(200, json={"choices": [{"message": {"content": content}}]})
     )
     assert call(client) == {"body_md": "окончание \\ος и \\(x\\)", "ok": 'a"b\n'}
+
+
+def test_raw_newline_inside_string_is_accepted():
+    from greekpipe.llm import _loads_concatenated
+    assert _loads_concatenated('{"body_md": "строка 1\nстрока 2\tтаб"}') == {"body_md": "строка 1\nстрока 2\tтаб"}
